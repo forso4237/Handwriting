@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-01-01
+
 ### [1.0.1] - 2027-01-01
 
 ### Changed
@@ -18,5 +20,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial Release
 
-[unreleased]: https://github.com/forso4237/Handwriting/compare/1.0.0...HEAD
+[unreleased]: https://github.com/forso4237/Handwriting/compare/1.0.1...HEAD
+[1.0.1]: https://github.com/forso4237/Handwriting/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/forso4237/Handwriting/compare/e635c580d36f79bfe717907fe46bc4d6b4897db9...1.0.0
